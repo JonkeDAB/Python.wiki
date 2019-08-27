@@ -1,1 +1,1 @@
-Welcome to the Python wiki!
+https://github.com/JonkeDAB/Python/wiki/Git-installation-och-konfiguration
