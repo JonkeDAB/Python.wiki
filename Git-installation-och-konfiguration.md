@@ -16,6 +16,6 @@
 4. git add . eller git add (filnamn)
 5. "git status" Det ska dyka upp alla filer som behöver synkas till molnet
 6. git commit -m "egen kommentar"
-7. git remote add origin https://github.com/JonkeDAB/Python.git
+7. git remote add origin https://github.com/JonkeDAB/Python.git (länken till github)
 8. Git push -u origin master
 9. Om allt funkar ska du kunna skriva "git status" och powershell ska då säga att det inte finns något som väntar att committas.
